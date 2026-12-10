@@ -2,7 +2,7 @@
 
 **Student:** LEE JUN YI  
 **Business Need:** Inventory Management  
-**UC:** Track quantity of stocks and generate purchase order drafts for low-stock items  
+**UC:** Monitoring quantity of stocks and generate purchase order drafts for low-stock items  
 
 **Actor:** Staff member  
 
