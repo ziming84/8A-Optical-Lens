@@ -1,6 +1,5 @@
 Student: LEE JUN YI
-Business Need: Product and Order Management
-
+Business Need: Inventory Management
 UC: Track quantity of stocks and generate purchase order drafts for low-stock items
 
 Actor: Staff member
