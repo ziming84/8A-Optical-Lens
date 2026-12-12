@@ -1,0 +1,194 @@
+# AI Collaboration & Refinement Log
+
+- **Student Name:** Zi Ming
+- **Project:** 8A Optical Lens Staff Portal
+- **Business Need:** Standardised Customer Service and Multilingual Communication
+
+## AI Tool(s) Used
+
+- **Figma Make:** Used to generate, refine and transform the customer support wireframe into a high-fidelity interactive prototype.
+- **ChatGPT:** Used to develop the use case, improve AI prompts and identify possible wireframe improvements.
+
+## AI-Assisted Sections
+
+AI tools were used to create and improve the 8A Optical Lens Customer Support System.
+
+The prototype contains six screens:
+
+1. Customer Welcome and Language Selection.
+2. Customer Support Chat.
+3. AI Searching Verified Knowledge Base.
+4. AI Response.
+5. Answer Not Found (A1).
+6. Human Assistance Confirmation (A2).
+
+The system supports English, Mandarin, Malay and Tamil. It allows customers to ask questions, receive answers based on verified company information and request human assistance when necessary.
+
+### Prompts Used
+
+**1. UC-01 – Receive Customer Support in Preferred Language**
+
+**Purpose:** Generate the original low-fidelity wireframe based on my use case and business need.
+
+**Prompt:**
+
+Create a LOW-FIDELITY WIREFRAME for a customer support system for 8A Optical Lens Staff Portal.
+
+Student Name: Zi Ming
+
+Business Need: Standardised Customer Service and Multilingual Communication
+
+Use Case: Receive Customer Support in Preferred Language
+
+Design six screens covering language selection, customer chat, verified knowledge-base searching, AI response, answer not found and human assistance confirmation.
+
+Include English, Mandarin, Malay and Tamil language options.
+
+Show the main customer journey and A1/A2 alternative flows.
+
+Use simple black, white and grey colours, basic rectangles, lines, text and placeholder buttons. Focus on layout, information placement and navigation. Do not create a finished UI design.
+
+**2. Low-Fidelity Wireframe Refinement**
+
+**Purpose:** Evaluate and improve the original six-screen wireframe without changing its structure.
+
+**Prompt:**
+
+Improve my existing low-fidelity wireframe for the 8A Optical Lens Customer Support System.
+
+Keep all six existing screens and preserve the existing user journey and screen structure.
+
+Improve the language selection, customer chat, verified knowledge-base search, AI response, answer-not-found screen and human assistance confirmation.
+
+Add a clearly highlighted selected language, timestamps, distinct customer and AI messages, a processing indicator, helpful/not helpful buttons and clear human assistance confirmation.
+
+Ensure the AI does not guess or provide unverified information.
+
+Maintain the strict black, white and grey low-fidelity style.
+
+**3. High-Fidelity Visual Design**
+
+**Purpose:** Transform the improved low-fidelity wireframe into a polished and interactive prototype.
+
+**Prompt:**
+
+Transform my existing 8A Optical Lens Customer Support System low-fidelity wireframe into a polished high-fidelity visual design.
+
+Preserve all six existing screens and the main user journey and A1/A2 alternative flows.
+
+Use a professional optical business design with a white background, dark navy text, light blue accents, rounded cards and buttons, consistent spacing and clear visual hierarchy.
+
+Include language selection, customer chat, verified knowledge-base searching, AI responses, helpful/not helpful feedback, answer-not-found flow and pending human assistance confirmation.
+
+Make the prototype interactive and suitable for a project presentation.
+
+## Evaluation & Refinements Made
+
+### What Was Kept (and Why)
+
+- Kept all six screens because they represent the complete customer support journey.
+- Kept English, Mandarin, Malay and Tamil language options to support customers with different language preferences.
+- Kept the centralised verified knowledge base to encourage consistent and reliable answers.
+- Kept the A1 answer-not-found flow so customers can request human assistance when verified information is unavailable.
+- Kept the A2 human assistance flow so customers can receive further help when the AI response is insufficient.
+- Kept the main journey and directional connectors because they make the system workflow easier to understand.
+
+### What Was Refined in Figma
+
+**Stage 1: Low-Fidelity Improvements**
+
+1. Highlighted the selected language and improved the Continue button.
+2. Distinguished customer messages from AI responses and added timestamps.
+3. Improved the processing message to "Searching verified company information..."
+4. Reinforced that the AI uses verified company information.
+5. Added Helpful and Not Helpful feedback options.
+6. Improved the Answer Not Found message to explain that the AI will not guess or provide unverified information.
+7. Made the Pending Human Assistance status clearer.
+
+**Stage 2: High-Fidelity Improvements**
+
+1. Changed the monochrome wireframe into a professional white, dark navy and light blue visual design.
+2. Added rounded cards, buttons and message bubbles.
+3. Improved typography, spacing and visual hierarchy.
+4. Made the prototype interactions available across all six screens.
+5. Added language selection and language-changing interactions.
+6. Added editable customer questions and submission interactions.
+7. Added navigation for the verified answer and A1 answer-not-found flows.
+8. Added feedback interactions and the A2 human assistance flow.
+9. Added navigation to return to customer support and ask another question.
+
+These improvements made the prototype more visually consistent, easier to navigate and more suitable for demonstrating the proposed customer support system.
+
+## Verification
+
+- Original low-fidelity wireframe: Build successful.
+- Refined low-fidelity wireframe: Build successful.
+- High-fidelity interactive prototype: Build successful.
+- Build verification was completed using `pnpm build`.
+
+Note: Successful builds verify that the project builds successfully. They do not by themselves confirm that every interaction works correctly, so the prototype should also be tested manually.
+
+## Self-Check
+
+- [x] All six screens are included.
+- [x] English, Mandarin, Malay and Tamil language options are included.
+- [x] The main customer journey is represented.
+- [x] A1 (Answer Not Found) is represented.
+- [x] A2 (Human Assistance) is represented.
+- [x] The low-fidelity wireframe was evaluated and refined.
+- [x] The high-fidelity design follows the original use case.
+- [x] All buttons and navigation have been manually tested.
+- [x] Screenshots of the original and refined wireframes have been saved.
+- [x] The final prototype has been added to the shared team Figma file.
+
+---
+
+## Peer Review Annotations
+
+### Reviewer 1: Kaibo — [Date]
+
+- **Use Case & Prompt Alignment:**
+  [To be completed by Kaibo.]
+
+- **Wireframe & Clickable Flow:**
+  [To be completed by Kaibo.]
+
+- **UI & AI Refinement Check:**
+  [To be completed by Kaibo.]
+
+- **Action Items:**
+  [Record actual suggestions from Kaibo.]
+
+- **Status:** [To be completed by Kaibo.]
+
+### Reviewer 2: Jovan — [Date]
+
+- **Use Case & Prompt Alignment:**
+  [To be completed by Jovan.]
+
+- **Wireframe & Clickable Flow:**
+  [To be completed by Jovan.]
+
+- **UI & AI Refinement Check:**
+  [To be completed by Jovan.]
+
+- **Action Items:**
+  [Record actual suggestions from Jovan.]
+
+- **Status:** [To be completed by Jovan.]
+
+### Reviewer 3: Jun Yi — [Date]
+
+- **Use Case & Prompt Alignment:**
+  [To be completed by Jun Yi.]
+
+- **Wireframe & Clickable Flow:**
+  [To be completed by Jun Yi.]
+
+- **UI & AI Refinement Check:**
+  [To be completed by Jun Yi.]
+
+- **Action Items:**
+  [Record actual suggestions from Jun Yi.]
+
+- **Status:** [To be completed by Jun Yi.]
