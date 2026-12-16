@@ -21,3 +21,9 @@
 * **4a.** No items fall below the predefined minimum stock threshold → system indicates no low-stock alerts or restock drafts needed
 
 **Postcondition:** Inventory records and stock availability are updated centrally, low-stock alerts are shown for below-threshold items, and purchase order drafts are generated for items needing restocking
+
+***Expected Benefits:**
+• Replaces the need for manual intervention.
+• Orders are being made quicker and can be collected immediately.
+• Proactive replenishment whenever products run low
+• Systematic purchasing decision to streamline order draft creation.
